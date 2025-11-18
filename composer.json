@@ -2,7 +2,7 @@
     "name": "admin/auto",
     "autoload": {
         "psr-4": {
-            "Admin\\Auto\\": "src/"
+            "Demo\\": "./src/Demo" 
         }
     },
     "authors": [
