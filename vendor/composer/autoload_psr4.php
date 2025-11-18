@@ -6,5 +6,5 @@ $vendorDir = dirname(__DIR__);
 $baseDir = dirname($vendorDir);
 
 return array(
-    'Admin\\Auto\\' => array($baseDir . '/src'),
+    'Demo\\' => array($baseDir . '/src/Demo'),
 );

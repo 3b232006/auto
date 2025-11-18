@@ -7,16 +7,16 @@ namespace Composer\Autoload;
 class ComposerStaticInitefcf89ce89ff1f89789c7c2a6691ce7f
 {
     public static $prefixLengthsPsr4 = array (
-        'A' => 
+        'D' => 
         array (
-            'Admin\\Auto\\' => 11,
+            'Demo\\' => 5,
         ),
     );
 
     public static $prefixDirsPsr4 = array (
-        'Admin\\Auto\\' => 
+        'Demo\\' => 
         array (
-            0 => __DIR__ . '/../..' . '/src',
+            0 => __DIR__ . '/../..' . '/src/Demo',
         ),
     );
 
